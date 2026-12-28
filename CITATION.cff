@@ -3,7 +3,9 @@ message: "If you use this benchmark, please cite it as below."
 title: "Quantifying data-leakage inflation in transcriptomic machine-learning benchmarks"
 type: software
 authors:
-  - alias: th2109252-coder
+  - family-names: Hu
+    given-names: Fengyuan
+    orcid: "https://orcid.org/0009-0003-7814-4864"
 repository-code: "https://github.com/th2109252-coder/bioinfo-leakage-benchmark"
 license: MIT
 version: 0.3.0
