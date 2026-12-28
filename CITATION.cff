@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "Quantifying data-leakage inflation in transcriptomic machine-learning benchmarks"
+type: software
+authors:
+  - alias: th2109252-coder
+repository-code: "https://github.com/th2109252-coder/bioinfo-leakage-benchmark"
+license: MIT
+version: 0.3.0
+date-released: 2026-12-28
+keywords:
+  - data leakage
+  - transcriptomics
+  - machine learning
+  - cross-validation
+  - benchmark reproducibility
+  - GEO
+abstract: >-
+  Controlled simulation plus five public GEO cohorts and four classifiers
+  quantifying how common pipeline mistakes (feature selection before
+  splitting, full-data scaling, near-duplicate samples, batch confounding)
+  inflate apparent AUC. Under permuted labels, leakage manufactures
+  AUC 0.85-0.90 from pure noise.
